@@ -1,0 +1,11 @@
+# 运行时生成的敏感文件与数据，绝不入库
+config.json
+*.db
+reality.json
+.session_secret
+admin_credentials.txt
+downloads/
+tls/
+venv/
+__pycache__/
+*.pyc

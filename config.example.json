@@ -1,0 +1,16 @@
+{
+  "base": "/opt/vpnadmin",
+  "sui_db": "/usr/local/s-ui/db/s-ui.db",
+  "server_ip": "203.0.113.10",
+  "pin_sha256": "",
+  "port": 8443,
+  "public_base": "http://203.0.113.10:8443",
+  "admin_host": "203.0.113.10",
+  "node_region": "直连",
+  "reality_sni": "www.microsoft.com",
+  "cdn_host": "",
+  "cdn_port": 2053,
+  "cdn_ws_path": "/cdn-ws",
+  "tls_cert": "",
+  "tls_key": ""
+}
